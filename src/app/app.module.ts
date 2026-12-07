@@ -28,6 +28,7 @@ import { AboutComponent } from './components/about/about.component';
 import { SpotifyPlaylistComponent } from './components/shared/spotify-playlist/spotify-playlist.component';
 import { GithubContributionsModule } from "@luizppa/ng-github-contributions";
 import { NavLinksComponent } from './components/nav-links/nav-links.component';
+import { ParallaxDirective } from './directives/parallax.directive';
 
 @NgModule({
   declarations: [
@@ -53,6 +54,7 @@ import { NavLinksComponent } from './components/nav-links/nav-links.component';
     AboutComponent,
     SpotifyPlaylistComponent,
     NavLinksComponent,
+    ParallaxDirective,
   ],
   imports: [
     BrowserModule,

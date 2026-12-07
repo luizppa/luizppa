@@ -1,6 +1,6 @@
 .section { 
     position: relative;
-    height: 600px;
+    height: 612px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -9,22 +9,24 @@
     z-index: -1;
 }
 
-.parallax::after {
-    content: " ";
-    position: absolute;
+.parallax-background {
+    z-index: -1;
     top: 0;
+    left: 0;
     right: 0;
     bottom: 0;
-    left: 0;
-    transform: translateZ(-2px)  translateX(-7px) translateY(-168px) scale(2);
-    background-size: 100%;
-    z-index: -2;
+    overflow: hidden !important;
+    position: fixed;
+    overflow: hidden;
 }
 
-.background::after {
-    background-size: cover;
-    background-position-x: center;
-    background-image: url('../../../../assets/images/parallax-background.jpg');
+.parallax-background-content {
+    display: flex;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden !important;
+    transform: translateY(-128px);
 }
 
 p {
@@ -69,10 +71,6 @@ h1::after {
 
     .section { 
         height: 400px;
-    }
-
-    .parallax::after {
-        transform: translateZ(-2px) translateY(-240px) scale(2);
     }
 
     p {
