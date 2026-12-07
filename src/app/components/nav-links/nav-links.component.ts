@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, HostListener, OnInit, ElementRef } from '@angular/core';
 
 @Component({
   selector: 'app-nav-links',
@@ -7,22 +7,18 @@ import { Component, OnInit } from '@angular/core';
 })
 export class NavLinksComponent implements OnInit {
 
-  constructor() { }
+
+  constructor(private navbar: ElementRef<HTMLElement>) { }
 
   ngOnInit(): void {
   }
 
   public scrollToSection(sectionId: string) {
-    const navElement = document.getElementById('nav-links');
-    if (!navElement) {
-      console.warn('Nav element not found.');
-      return;
-    }
-    const offset = navElement.offsetHeight + navElement.style.top;
+    const offset = this.navbar.nativeElement.offsetHeight + Number(this. navbar.nativeElement.style.top);
     const element = document.getElementById(sectionId);
     if (element) {
-      element.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      window.scrollBy(0, -offset); // Adjust the scroll position to account for the header
+      element.scrollIntoView({ behavior: 'smooth', block: 'start',  });
+      // window.scrollBy(0, -offset); // Adjust the scroll position to account for the header
     }
   }
 

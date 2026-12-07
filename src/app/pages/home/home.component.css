@@ -1,16 +1,11 @@
-.wrapper {
-    /* height: 100vh; */
-    overflow-x: hidden;
-    /* overflow-y: auto; */
-    /* perspective: 2px; */
+#content {
+    overflow-x: clip;
+    min-height: 100vh;
+    position: relative;
 }
 
 #title {
     text-align: center;
-}
-
-#content {
-    min-height: 100vh;
 }
 
 #medias {
@@ -20,9 +15,15 @@
     background-color: white;
     display: flex;
     justify-content: center;
-    /* padding-left: 100px; */
 }
 
 app-github-widget {
     margin-top: -160px;
+}
+
+app-nav-links {
+    display: block;
+    position: sticky;
+    top: 0;
+    z-index: 10;
 }
