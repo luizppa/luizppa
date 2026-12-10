@@ -66,20 +66,6 @@ export class GithubWidgetComponent implements OnInit {
       this.user = user;
     }, () => {
       console.log('error comunicating with github');
-      this.user = {
-        id: -1,
-        login: 'luizppa',
-        name: 'Luiz',
-        avatar_url: 'https://avatars.githubusercontent.com/u/17275772?v=4',
-        html_url: 'https://github.com/luizppa',
-        followers: null,
-        following: null,
-        public_repos: null,
-        public_gists: null,
-        bio: 'BCS from Universidade Federal de Minas Gerais. Software Engineer at @PathPointLabs.',
-        location: '',
-        company: '',
-      }
     });
   }
 
